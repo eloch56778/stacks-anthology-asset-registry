@@ -1,0 +1,1 @@
+# stacks-anthology-asset-registry
